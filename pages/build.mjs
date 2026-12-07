@@ -28,7 +28,7 @@ function render(section){
    if(i===0)body+=`<figcaption><h2>${escape(w.title)}${w.date?'<span>, '+escape(w.date.slice(0,4))+'</span>':''}</h2>${w.medium||w.dimensions?'<p>'+escape([w.medium,w.dimensions].filter(Boolean).join(', '))+'</p>':''}${w.description?'<div class="prose">'+escape(w.description)+'</div>':''}</figcaption>`;
    body+='</figure>';
   }body+='</article>';}
-  body+='</div>'+(items.length?'<a class="index-return" href="#index" aria-label="Back to project index">INDEX</a>':'');
+  body+='</div>';
  }else if(section==='about')body+=`<section class="paper-text" aria-label="Artist biography"><div class="prose">${escape(settings.cv)}</div></section>`;
  else body+=`<section class="paper-text paper-contact" aria-label="Contact"><div class="prose">${escape(settings.contact)}</div>${settings.email?'<a href="mailto:'+escape(settings.email)+'">'+escape(settings.email)+'</a>':''}${/^https:\/\/(www\.)?instagram\.com\//i.test(settings.instagram||'')?'<a href="'+escape(settings.instagram)+'" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>':''}</section>`;
  return '<main class="paper-site paper-inner">'+body+'</main>';
