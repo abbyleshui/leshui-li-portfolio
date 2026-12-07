@@ -1,0 +1,3 @@
+# Local development identity supplied by the Sites loopback mock sign-in.
+OWNER_EMAIL=seedy@sites.test
+# Production must use your own owner email, stored as a runtime secret.
